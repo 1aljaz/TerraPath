@@ -12,7 +12,7 @@ public class TerenCanvas : Control
     public override void Render(DrawingContext context)
     {
         if (Teren == null) return;
-        double celica = Math.Min(Bounds.Width / Teren.Sirina, Bounds.Height / Teren.Dolzina);
+        double celica = Math.Max(1, Math.Floor(Math.Min(Bounds.Width / Teren.Sirina, Bounds.Height / Teren.Dolzina)));
         for (int x = 0; x < Teren.Sirina; x++)
         {
             for (int y = 0; y < Teren.Dolzina; y++)
