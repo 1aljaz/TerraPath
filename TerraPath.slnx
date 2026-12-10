@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TerraPath/TerraPath.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TerraPath.Tests/TerraPath.Tests.csproj" />
+  </Folder>
+</Solution>
