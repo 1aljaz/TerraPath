@@ -7,6 +7,6 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
-        Platno.Teren = new TerraPath.Models.GeneratorTerena().Gradient(100, 100);
+        Platno.Teren = new TerraPath.Models.GeneratorTerena().PerlinovSum(100, 100, 10, 69);
     }
 }
